@@ -1,0 +1,6 @@
+[package]
+name = "mentiroso"
+type = "bin"
+authors = [""]
+
+[dependencies]
